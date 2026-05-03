@@ -2,6 +2,7 @@ import Footer from "../components/section/footer/Footer";
 import FAQ from "../components/section/homeSection/FAQ";
 import FeaturedCategories from "../components/section/homeSection/FeaturedCategories";
 import Hero from "../components/section/homeSection/Hero";
+import OfferSection from "../components/section/homeSection/OfferSection";
 import PromoSection from "../components/section/homeSection/PromoSection";
 import Testimonials from "../components/section/homeSection/Testimonials";
 import TopBrands from "../components/section/homeSection/TopBrands";
@@ -19,6 +20,7 @@ export default function Home() {
       <TopBrands />
       <FAQ/>
       <Testimonials />
+      <OfferSection/>
       <Footer/>
     </div>
   );
