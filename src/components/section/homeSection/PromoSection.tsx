@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import bannerImg from '@/src/app/assets/image/child-banner.png'; 
+import bannerImg from '@/src/assets/image/child-banner.png'; 
 import { ArrowRight } from 'lucide-react';
 import Container from '../../shared/container/Container';
 

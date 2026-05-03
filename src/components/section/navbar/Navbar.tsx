@@ -23,9 +23,9 @@ const Navbar = () => {
 
   const menuItems = [
     { name: "Home", href: "/" },
-    { name: "Sale", href: "/sale" },
-    { name: "Shop", href: "/shop" },
-    { name: "Blog", href: "/blog" },
+    { name: "About", href: "/about" },
+    { name: "Products", href: "/products" },
+    { name: "Categories", href: "/categories" },
     { name: "Contact Us", href: "/contact" },
   ];
 
@@ -46,7 +46,7 @@ const Navbar = () => {
       }`}
     >
       <Container>
-        <nav className="flex items-center justify-between px-4 md:px-6 w-full">
+        <nav className="flex items-center justify-between w-full">
           {/* Logo Section */}
           
             <Logo/>
@@ -102,13 +102,8 @@ const Navbar = () => {
                   side="right"
                   className="bg-white border-l-0 w-[85%] sm:w-[380px] p-0 flex flex-col"
                 >
-                  <div className="p-8 border-b flex items-center gap-3">
-                    <div className="w-8 h-8 bg-black rounded-full flex items-center justify-center">
-                      <span className="text-white text-xs font-bold">B</span>
-                    </div>
-                    <span className="text-xl font-bold uppercase tracking-widest">
-                      bespoke
-                    </span>
+                  <div className="p-6 border-b  items-center gap-3">
+                    <Logo/>
                   </div>
 
                   <div className="flex flex-col gap-1 p-6 overflow-y-auto">
